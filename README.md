@@ -66,16 +66,15 @@ model.fit(X_train, Y_train)
 6. Model Evaluation
 
 Accuracy was calculated on:
-
 Training Data
 Test Data
 accuracy_score()
-7. Prediction System
 
+7. Prediction System
 A custom sonar signal can be provided to the model, which predicts whether the object is a Rock or a Mine.
 
-Results
-Metric	Value
+Results:
+Metric	Value:
 Training Accuracy	~83-85%
 Test Accuracy	~75-85%
 
@@ -87,17 +86,10 @@ Input:
 
 input_data = (...)
 
-Output:
+Output: Mine or Rock
 
-Mine
-
-or
-
-Rock
-Key Learnings
 
 Through this project, I learned:
-
 Binary Classification
 Logistic Regression
 Train-Test Splitting
